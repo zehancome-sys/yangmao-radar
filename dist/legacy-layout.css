@@ -1,0 +1,3 @@
+/* Existing layout and compatibility hooks have lower priority than the
+   unmodified upstream component stylesheet, regardless of selector weight. */
+@import url('./styles.css') layer(legacy);

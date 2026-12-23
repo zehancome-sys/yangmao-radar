@@ -1,0 +1,9 @@
+{
+  "name": "@codedgar/puppertino",
+  "version": "2.0.0",
+  "license": "MIT",
+  "source": "https://github.com/codedgar/Puppertino",
+  "package": "https://registry.npmjs.org/@codedgar/puppertino/-/puppertino-2.0.0.tgz",
+  "npmIntegrity": "sha512-Udv9uWoGp+hMa/r9foc9EKD8A3nADJV2UZBwq7CvtlEXxI3KcrMj6XI9cQSIxyNpZfX+6EXRLyEfDM4eYtIM1A==",
+  "cssSha256": "806c8606b4877c0ccc7eb3f8708fca3e63be70b4c97bcd6848d0300451b02f3f"
+}

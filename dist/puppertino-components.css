@@ -1,0 +1,2 @@
+/* Upstream components win over legacy layout; app adaptations remain explicit. */
+@import url('./vendor/puppertino/2.0.0/puppertino-desktop.min.css') layer(puppertino);
